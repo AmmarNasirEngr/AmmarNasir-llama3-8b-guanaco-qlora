@@ -22,7 +22,7 @@ Full-scale training (1 epoch over the entire ~9.8K-example dataset) produced the
 
 ## Try the fine-tuned adapter
 
-The LoRA adapter is published on the Hugging Face Hub: **[HF_USERNAME/llama-3-8b-guanaco-qlora](https://huggingface.co/HF_USERNAME/llama-3-8b-guanaco-qlora)** *(placeholder — link will be live once uploaded)*.
+The LoRA adapter is published on the Hugging Face Hub: **[AmmarNasir/llama-3-8b-guanaco-qlora](https://huggingface.co/AmmarNasir/llama-3-8b-guanaco-qlora)**.
 
 ```python
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
@@ -34,7 +34,7 @@ base_model = AutoModelForCausalLM.from_pretrained(
     quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4"),
     device_map="auto",
 )
-model = PeftModel.from_pretrained(base_model, "HF_USERNAME/llama-3-8b-guanaco-qlora")
+model = PeftModel.from_pretrained(base_model, "AmmarNasir/llama-3-8b-guanaco-qlora")
 ```
 
 ## What's in this repo
