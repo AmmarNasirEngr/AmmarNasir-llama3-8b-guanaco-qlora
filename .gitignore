@@ -1,0 +1,9 @@
+venv/
+results/
+results_full/
+merged_llama_model/
+__pycache__/
+*.pyc
+*.log
+.ipynb_checkpoints/
+.claude/
